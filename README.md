@@ -1,5 +1,7 @@
 # Sensor virtual de sílice en una planta de flotación
 
+> **EN · Flotation soft sensor.** A froth flotation plant gets its silica lab result hours late. Can a model estimate it earlier? On real plant data (2017), gradient boosting and an LSTM on minute-level process data beat "repeat the last lab result" by only 2–3 %, while cutting the lab delay from 2 h to 1 h cuts the error by 24 %. **Recommendation for the plant: speed up the lab or install an online analyzer before investing in a fancier model.** Iron concentrate was deliberately excluded as an input: it comes from the same lab assay, and using it is leakage.
+
 **Decisión que apoya:** el laboratorio entrega el % de sílice del concentrado con horas de atraso. ¿Puede un modelo estimarlo antes, para que el operador corrija a tiempo?
 
 **Datos:** planta real de flotación de mineral de hierro, marzo a septiembre de 2017 (Kaggle). Ver [DATOS.md](DATOS.md).
@@ -24,7 +26,7 @@ Prueba con agosto y septiembre (960 horas que ningún modelo vio). MAE es el err
 
 ```bash
 python -m venv .venv
-.venv/Scripts/python -m pip install torch pandas scikit-learn matplotlib   # en Mac: .venv/bin/python
+.venv/Scripts/python -m pip install -r requirements.txt   # en Mac: .venv/bin/python
 # descargar los datos (ver DATOS.md) a data/raw/
 .venv/Scripts/python src/preparar.py
 .venv/Scripts/python src/entrenar_gbm.py
@@ -34,3 +36,6 @@ python -m venv .venv
 Resultados en `reports/`: métricas en JSON, gráficas de una semana de prueba y `donde_esta_el_valor.png` (`src/grafica_valor.py`).
 
 **En Mac con chip Apple:** PyTorch puede usar la GPU con `device="mps"` (pendiente de agregar a `entrenar_lstm.py`). Para este modelo pequeño la CPU basta.
+
+---
+Autor: Sergio Andrés López · [sergioandreslopez.com](https://sergioandreslopez.com) · Licencia MIT (el código; los datos pertenecen a su autor en Kaggle).
