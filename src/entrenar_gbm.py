@@ -75,6 +75,7 @@ def main():
         modelo.fit(X[tr], (y - base)[tr])
         pred = pd.Series(modelo.predict(X[te]), index=y[te].index) + base[te]
 
+        pred.rename("pred").to_csv(REPORTS / f"pred_gbm_{nombre}.csv")
         filas = [metricas(y[te], pred, "gradient_boosting"),
                  metricas(y[te], np.full(te.sum(), y[tr].mean()), "promedio_historico")]
         if retraso is not None:

@@ -5,8 +5,8 @@
     "comparacion": [
       {
         "modelo": "gradient_boosting",
-        "MAE": 0.835,
-        "RMSE": 1.118,
+        "MAE": 0.834,
+        "RMSE": 1.117,
         "detecta_fuera_spec_recall": 0.044,
         "detecta_fuera_spec_precision": 0.909
       },
@@ -28,7 +28,7 @@
         "MAE": 0.404,
         "RMSE": 0.662,
         "detecta_fuera_spec_recall": 0.752,
-        "detecta_fuera_spec_precision": 0.81
+        "detecta_fuera_spec_precision": 0.817
       },
       {
         "modelo": "promedio_historico",
@@ -52,10 +52,10 @@
     "comparacion": [
       {
         "modelo": "gradient_boosting",
-        "MAE": 0.528,
-        "RMSE": 0.801,
-        "detecta_fuera_spec_recall": 0.628,
-        "detecta_fuera_spec_precision": 0.755
+        "MAE": 0.529,
+        "RMSE": 0.802,
+        "detecta_fuera_spec_recall": 0.624,
+        "detecta_fuera_spec_precision": 0.758
       },
       {
         "modelo": "promedio_historico",
@@ -73,18 +73,18 @@
       }
     ],
     "importancia_top": {
-      "% Silica Concentrate lab t-2": 0.1148,
-      "% Silica Concentrate lab t-3": 0.0098,
-      "Ore Pulp pH media6h": 0.003,
+      "% Silica Concentrate lab t-2": 0.1163,
+      "% Silica Concentrate lab t-3": 0.0099,
+      "Ore Pulp pH media6h": 0.0023,
       "% Iron Concentrate lab t-3": 0.0022,
-      "Flotation Column 06 Air Flow t-1": 0.0013,
-      "Flotation Column 06 Level std": 0.0011,
+      "Flotation Column 06 Air Flow t-1": 0.0014,
       "Ore Pulp Density t-1": 0.0009,
-      "Starch Flow t-2": 0.0008,
-      "Flotation Column 06 Air Flow t-3": 0.0008,
-      "Flotation Column 07 Air Flow": 0.0008,
-      "Flotation Column 04 Level t-1": 0.0007,
-      "Ore Pulp pH t-3": 0.0006
+      "Flotation Column 06 Level std": 0.0009,
+      "Ore Pulp pH t-2": 0.0008,
+      "Flotation Column 06 Air Flow t-3": 0.0007,
+      "Flotation Column 05 Air Flow std": 0.0007,
+      "Flotation Column 07 Air Flow": 0.0007,
+      "Starch Flow t-2": 0.0006
     }
   }
 }
